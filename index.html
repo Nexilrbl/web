@@ -1,0 +1,1493 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Nexil - Kho Script</title>
+
+    <script>
+        /* =========================================================================
+           ⚡ BẢNG CÀI ĐẶT NHANH TOÀN BỘ ẢNH & CHỮ TRÊN WEB (CHỈ CẦN SỬA Ở ĐÂY) ⚡
+           =========================================================================
+           👉 Quy tắc duy nhất: Chỉ sửa nội dung NẰM GIỮA 2 dấu nháy kép " ... "
+           👉 Không xoá dấu phẩy (,) ở cuối mỗi dòng!
+           ========================================================================= */
+        window.CAI_DAT_WEB = {
+
+            /* =====================================================================
+               [MỤC 1 - 🖼️ ẢNH LOGO & ✏️ TIÊU ĐỀ TRANG]
+               📌 Cách lấy link ảnh Logo:
+                  1. Vào trang https://imgbb.com -> bấm Upload ảnh của bạn
+                  2. Chọn mục "HTML full linked" hoặc "Direct links"
+                  3. Copy đường link có đuôi .png hoặc .jpg rồi dán vào `logoDauTrang`
+               ===================================================================== */
+            tieuDeTabTrinhDuyet: "Nexil - Kho Script Vip",              // ✏️ Tên hiện trên thanh tab trình duyệt
+            logoDauTrang: "https://i.ibb.co/k2R9N9fH/B7650-CF6-D6-BF-4683-9-CF5-AC4-CC01-C89-DF.png", // 🖼️ Link ảnh Logo tròn đầu trang
+            chuHuyHieuTrenLogo: "Kho Scripts Roblox",                          // ✏️ Chữ trong khung nhỏ trên câu chào (để "" nếu muốn ẩn)
+            dongChao: "Hi, Welcome to my web",                                        // ✏️ Dòng chữ chào phía trên tên web
+            tenHienThi: "Nexil",                                              // ✏️ Tên thương hiệu lớn đầu trang
+
+            /* =====================================================================
+               [MỤC 2 - 🔗 THANH HƯỚNG DẪN VƯỢT LINK]
+               ===================================================================== */
+            textCachVuotLink: "Cách Vượt Link Lấy File Mod",                   // ✏️ Tiêu đề thanh hướng dẫn
+            subTextCachVuotLink: "Xem video hướng dẫn vượt link nhanh trong 10s", // ✏️ Dòng mô tả nhỏ bên dưới
+            linkCachVuotLink: "https://t.me/+T7S8-2WsJbNhZTI1",                // 🔗 Link video / bài hướng dẫn khi bấm vào
+
+            /* =====================================================================
+               [MỤC 3 - ✏️ TIÊU ĐỀ DANH MỤC, Ô TÌM KIẾM & CHỮ TRÊN NÚT]
+               ===================================================================== */
+            tieuDeDanhMuc: "• DANH MỤC SCRIPT •",                              // ✏️ Tiêu đề lớn của khu vực danh sách
+            chuNutTatCa: "Tất Cả",                                             // ✏️ Chữ trên nút hiển thị tất cả mục
+            chuOTimKiem: "🔍 Tìm nhanh script",                                // ✏️ Chữ mờ gợi ý trong ô tìm kiếm
+            chuNgayUp: "Ngày up:",                                             // ✏️ Chữ phía trước ngày đăng trên mỗi thẻ
+            chuTrangThaiWorking: "Working",                                    // ✏️ Chữ trong nhãn màu xanh bên cạnh ngày đăng (để "" để ẩn)
+            chuNutLinkTai: "Link Tải",                                         // ✏️ Chữ trên nút tải màu tím
+            chuNhanBannerMacDinh: "Nexil",                                    // ✏️ Nhãn chữ tự hiện khi bài không gắn ảnh banner
+
+            /* =====================================================================
+               [MỤC 4 - 🎵 NHẠC NỀN]
+               ===================================================================== */
+            linkNhacNen: "https://raw.githubusercontent.com/Rxaovvip/web/refs/heads/main/cc.mp3", // 🎵 Link file nhạc .mp3
+
+            /* =====================================================================
+               [MỤC 5 - 📁 DANH SÁCH SCRIPT / MOD, 🖼️ ẢNH BANNER & 🔗 LINK TẢI]
+               👉 Đổi tên TAB danh mục: sửa chữ bên trái dấu hai chấm (vd "Ô Tô" -> "Tên Mới")
+               👉 Đổi ảnh bìa / tiêu đề / ngày / link tải: sửa `banner`, `title`, `date`, `linkTai`
+               👉 Thêm 1 bài mới: copy nguyên cụm { ... }, dán xuống dưới; bật `noBanner: true` nếu muốn ẩn khung ảnh
+               ===================================================================== */
+            categories: {
+
+                // ==================== 📁 DANH MỤC 1: Ô TÔ ====================
+                "Ô Tô": {
+                    items: [
+                        {
+                            id: "oto_1",
+                            title: "MOD SIÊU XE LAMBORGHINI AVENTADOR GTA 5",   // ✏️ Tiêu đề bài đăng
+                            date: "14/11/2026",                                 // ✏️ Ngày đăng
+                            banner: "",                                         // 🖼️ Dán link ảnh bìa 16:9 (để "" sẽ tự tạo bìa tím đẹp)
+                            linkTai: "https://google.com"                       // 🔗 Dán link tải file
+                        },
+                        {
+                            id: "oto_2",
+                            title: "PACK SIÊU XE BUGATTI & FERRARI ĐỘ BODYKIT", // ✏️ Tiêu đề bài đăng
+                            date: "14/11/2026",                                 // ✏️ Ngày đăng
+                            banner: "",                                         // 🖼️ Dán link ảnh bìa 16:9
+                            linkTai: "https://google.com"                       // 🔗 Dán link tải file
+                        }
+                    ]
+                },
+
+                // ==================== 📁 DANH MỤC 2: XE MÁY ====================
+                "Xe Máy": {
+                    items: [
+                        {
+                            id: "xemay_1",
+                            title: "MOD Ex Độ Keng",                            // ✏️ Tiêu đề bài đăng
+                            date: "14/11/2026",                                 // ✏️ Ngày đăng
+                            banner: "https://i.ibb.co/nsnNg2hN/IMG-2888.png",   // 🖼️ Link ảnh bìa 16:9
+                            linkTai: "https://vuotnhanh.com/Wh55"               // 🔗 Link tải file
+                        },
+                        {
+                            id: "xemay_2",
+                            title: "MOD DREAM ZIN",                             // ✏️ Tiêu đề bài đăng
+                            date: "14/11/2026",                                 // ✏️ Ngày đăng
+                            banner: "https://i.ibb.co/YMBv4zF/IMG-2889.png",    // 🖼️ Link ảnh bìa 16:9
+                            linkTai: "https://vuotnhanh.com/rnoY"               // 🔗 Link tải file
+                        }
+                    ]
+                },
+
+                // ==================== 📁 DANH MỤC 3: NHÂN VẬT ====================
+                "Nhân Vật": {
+                    items: [
+                        {
+                            id: "nhanvat_1",
+                            title: "MOD SKIN NHÂN VẬT & TRANG PHỤC SIÊU ANH HÙNG HD", // ✏️ Tiêu đề bài đăng
+                            date: "14/11/2026",                                       // ✏️ Ngày đăng
+                            banner: "",                                               // 🖼️ Dán link ảnh bìa 16:9
+                            linkTai: "https://google.com"                             // 🔗 Dán link tải file
+                        },
+                        {
+                            id: "nhanvat_2",
+                            title: "PACK NHÂN VẬT ANIME & STREETWEAR GTA 5",          // ✏️ Tiêu đề bài đăng
+                            date: "14/11/2026",                                       // ✏️ Ngày đăng
+                            banner: "",                                               // 🖼️ Dán link ảnh bìa 16:9
+                            linkTai: "https://google.com"                             // 🔗 Dán link tải file
+                        }
+                    ]
+                },
+
+                // ==================== 📁 DANH MỤC 4: ĐỒ HOẠ ====================
+                "Đồ Hoạ": {
+                    items: [
+                        {
+                            id: "dohoa_1",
+                            title: "MOD ĐỒ HOẠ NVE REALISTIC ULTRA HD 4K GTA 5",      // ✏️ Tiêu đề bài đăng
+                            date: "14/11/2026",                                       // ✏️ Ngày đăng
+                            banner: "",                                               // 🖼️ Dán link ảnh bìa 16:9
+                            linkTai: "https://google.com"                             // 🔗 Dán link tải file
+                        },
+                        {
+                            id: "dohoa_2",
+                            title: "MOD SHADER REDUX & ENB SERIES SIÊU MƯỢT CHO MÁY YẾU", // ✏️ Tiêu đề bài đăng
+                            date: "14/11/2026",                                           // ✏️ Ngày đăng
+                            banner: "",                                                   // 🖼️ Dán link ảnh bìa 16:9
+                            linkTai: "https://google.com"                                 // 🔗 Dán link tải file
+                        }
+                    ]
+                },
+
+                // ==================== 📁 DANH MỤC 5: FILE MOD KHÁC (ẨN ẢNH BANNER) ====================
+                "File Mod Khác": {
+                    noBanner: true, // 👉 Đặt true để ẩn khung ảnh, chỉ hiện thẻ chữ + nút tải gọn đẹp
+                    items: [
+                        {
+                            id: "khac_1",
+                            title: "FILE MOD MENU CLEO & CHEAT GTA 5 FULL CHỨC NĂNG", // ✏️ Tiêu đề bài đăng
+                            date: "14/11/2026",                                       // ✏️ Ngày đăng
+                            linkTai: "https://google.com"                             // 🔗 Link tải file
+                        },
+                        {
+                            id: "khac_2",
+                            title: "FILE FIX VĂNG GAME & TĂNG FPS SIÊU MƯỢT CHO IOS/ANDROID", // ✏️ Tiêu đề bài đăng
+                            date: "14/11/2026",                                               // ✏️ Ngày đăng
+                            linkTai: "https://google.com"                                     // 🔗 Link tải file
+                        },
+                        {
+                            id: "khac_3",
+                            title: "FILE MOD ÂM THANH PÔ ĐỘ & TIẾNG ĐỘNG CƠ THẬT 100%", // ✏️ Tiêu đề bài đăng
+                            date: "14/11/2026",                                         // ✏️ Ngày đăng
+                            linkTai: "https://google.com"                               // 🔗 Link tải file
+                        }
+                    ]
+                }
+            }
+        };
+    </script>
+
+    <!-- =========================================================================
+         ⛔ PHẦN CODE HỆ THỐNG BÊN DƯỚI - KHÔNG CẦN CHỈNH SỬA ⛔
+         ========================================================================= -->
+
+    <!-- Google Fonts: Outfit & Space Grotesk cho thương hiệu; Be Vietnam Pro cho giao diện tiếng Việt -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Outfit:wght@700;800;900&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================================
+           BẢNG MÀU TÍM / VIOLET iOS LIQUID GLASS (LIGHT & DARK)
+        ========================================================== */
+        :root[data-theme="light"] {
+            --bg-main: #f4f0ff;
+            --text-primary: #1e1038;
+            --text-secondary: #645385;
+            --glass-bg: rgba(255, 255, 255, 0.74);
+            --glass-card: rgba(255, 255, 255, 0.88);
+            --glass-border: rgba(167, 139, 250, 0.36);
+            --glass-shadow: 0 12px 30px rgba(109, 40, 217, 0.10), inset 0 1.5px 2px rgba(255, 255, 255, 0.96);
+            --snow-color: #9333ea;
+            --snow-glow: rgba(168, 85, 247, 0.55);
+            --aurora-opacity: 0.32;
+            --verify-color: #8b5cf6;
+            --verify-glow: rgba(139, 92, 246, 0.45);
+        }
+
+        :root[data-theme="dark"] {
+            --bg-main: #090616;
+            --text-primary: #f5f3ff;
+            --text-secondary: #b4a5d6;
+            --glass-bg: rgba(28, 16, 54, 0.68);
+            --glass-card: rgba(22, 13, 44, 0.82);
+            --glass-border: rgba(192, 132, 252, 0.24);
+            --glass-shadow: 0 14px 36px rgba(0, 0, 0, 0.62), inset 0 1px 1.5px rgba(216, 180, 254, 0.22);
+            --snow-color: #e9d5ff;
+            --snow-glow: rgba(192, 132, 252, 0.9);
+            --aurora-opacity: 0.42;
+            --verify-color: #c4b5fd;
+            --verify-glow: rgba(196, 181, 253, 0.6);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+            transition: background-color 0.35s ease, color 0.35s ease;
+            position: relative;
+            user-select: none;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        @keyframes spin360 {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        @keyframes spinReverse {
+            0% { transform: rotate(360deg); }
+            100% { transform: rotate(0deg); }
+        }
+
+        /* =========================================================
+           HIỆU ỨNG CỰC QUANG TÍM & TUYẾT RƠI TOÀN TRANG
+        ========================================================== */
+        .aurora-bg {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+        .aurora-blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(88px);
+            opacity: var(--aurora-opacity);
+            animation: floatBlob 14s infinite alternate ease-in-out;
+            transition: opacity 0.35s ease;
+        }
+        .blob-1 { width: 300px; height: 300px; background: #8b5cf6; top: -70px; left: -80px; }
+        .blob-2 { width: 330px; height: 330px; background: #a855f7; top: 28%; right: -95px; animation-delay: -4s; }
+        .blob-3 { width: 290px; height: 290px; background: #d946ef; bottom: -60px; left: 12%; animation-delay: -8s; }
+
+        @keyframes floatBlob {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(30px, 35px) scale(1.12); }
+        }
+
+        #snowCanvas {
+            position: fixed;
+            inset: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none !important;
+            z-index: 2147483646;
+        }
+
+        #snow-crystal-layer {
+            position: fixed;
+            inset: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none !important;
+            z-index: 45;
+            overflow: hidden;
+        }
+        .snow-crystal {
+            position: absolute;
+            top: -40px;
+            color: var(--snow-color);
+            text-shadow: 0 0 8px var(--snow-glow);
+            pointer-events: none !important;
+            will-change: transform;
+            animation: crystalFall linear infinite;
+        }
+        @keyframes crystalFall {
+            0% { transform: translate3d(0, -5vh, 0) rotate(0deg); }
+            50% { transform: translate3d(var(--sway, 22px), 50vh, 0) rotate(180deg); }
+            100% { transform: translate3d(calc(var(--sway, 22px) * -0.6), 108vh, 0) rotate(360deg); }
+        }
+
+        /* =========================================================
+           KHỐI KÍNH iOS LIQUID GLASS
+        ========================================================== */
+        .liquid-glass {
+            background: var(--glass-bg);
+            backdrop-filter: blur(24px) saturate(190%);
+            -webkit-backdrop-filter: blur(24px) saturate(190%);
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--glass-shadow);
+        }
+
+        .liquid-card {
+            background: var(--glass-card);
+            backdrop-filter: blur(26px) saturate(190%);
+            -webkit-backdrop-filter: blur(26px) saturate(190%);
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--glass-shadow);
+            border-radius: 26px;
+            padding: 15px;
+            position: relative;
+        }
+
+        /* Thẻ gọn đẹp dành riêng cho mục không dùng Banner */
+        .liquid-card.no-banner-card {
+            padding: 18px 16px 16px;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1.5px solid rgba(168, 85, 247, 0.36);
+            box-shadow: 0 12px 28px rgba(124, 58, 237, 0.14), var(--glass-shadow);
+        }
+        .liquid-card.no-banner-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 16%;
+            right: 16%;
+            height: 3.5px;
+            border-radius: 0 0 99px 99px;
+            background: linear-gradient(90deg, #7c3aed, #a855f7, #e879f9);
+            box-shadow: 0 2px 12px rgba(168, 85, 247, 0.65);
+        }
+        .liquid-card.no-banner-card .script-title {
+            font-size: 15px;
+            margin-top: 2px;
+            margin-bottom: 14px;
+            padding: 0 4px;
+        }
+
+        .app-wrap {
+            position: relative;
+            z-index: 10;
+            width: 100%;
+            max-width: 440px;
+            margin: 0 auto;
+            padding: 14px 14px 110px;
+        }
+
+        /* Thanh trên cùng */
+        .top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+        .pill-btn {
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            color: var(--text-primary);
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+            white-space: nowrap;
+        }
+        .pill-btn:active { transform: scale(0.94); }
+        .live-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #a855f7;
+            box-shadow: 0 0 9px #a855f7;
+            flex-shrink: 0;
+        }
+
+        /* Khung Logo tròn + hào quang tím xoay */
+        .profile-box {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .avatar-stage {
+            position: relative;
+            width: 146px;
+            height: 146px;
+            margin: 0 auto 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .fire-aura-outer {
+            position: absolute;
+            inset: -8px;
+            border-radius: 50%;
+            background: conic-gradient(from 0deg, #7c3aed, #a855f7, #e879f9, #c084fc, #9333ea, #7c3aed);
+            filter: blur(14px);
+            opacity: 0.85;
+            animation: spin360 3.2s linear infinite;
+        }
+        .fire-aura-inner {
+            position: absolute;
+            inset: -3px;
+            border-radius: 50%;
+            background: conic-gradient(from 180deg, #c084fc, #7c3aed, #e879f9, #a855f7, #c084fc);
+            animation: spinReverse 2.4s linear infinite;
+        }
+        .hood-ring {
+            position: relative;
+            z-index: 3;
+            width: 132px;
+            height: 132px;
+            border-radius: 50%;
+            padding: 4px;
+            background: linear-gradient(160deg, #e879f9 0%, #9333ea 52%, #3b0764 100%);
+            box-shadow: 0 8px 26px rgba(147, 51, 234, 0.42), inset 0 2px 3px rgba(255, 255, 255, 0.48);
+        }
+        .avatar-circle {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 2.5px solid #ffffff;
+            background: #14082b;
+            position: relative;
+        }
+        .avatar-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .avatar-circle::after {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -65%;
+            width: 48%;
+            height: 200%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+            transform: rotate(25deg);
+            animation: shineSweep 3.5s infinite;
+        }
+        @keyframes shineSweep {
+            0% { left: -65%; }
+            35%, 100% { left: 145%; }
+        }
+
+        /* Huy hiệu phía trên lời chào */
+        .verified-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4.5px 14px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+            color: #7c3aed;
+            margin-bottom: 7px;
+        }
+        :root[data-theme="dark"] .verified-pill {
+            color: #d8b4fe;
+        }
+        .verified-pill-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #a855f7;
+            box-shadow: 0 0 8px #a855f7;
+            display: inline-block;
+        }
+        .hi-text {
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+
+        /* Tiêu đề thương hiệu PulseX (Outfit / Space Grotesk) */
+        .name-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 3px 0 14px;
+        }
+        .name-title {
+            font-family: 'Outfit', 'Space Grotesk', sans-serif;
+            font-size: 34px;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            text-transform: none;
+            background: linear-gradient(90deg, #6d28d9 0%, #9333ea 45%, #ec4899 80%, #6d28d9 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 4px 12px rgba(124, 58, 237, 0.28));
+            animation: neonFlow 4.5s linear infinite;
+            line-height: 1.15;
+        }
+        :root[data-theme="dark"] .name-title {
+            background: linear-gradient(90deg, #c4b5fd 0%, #a855f7 45%, #f472b6 80%, #c4b5fd 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 16px rgba(196, 181, 253, 0.5));
+        }
+        @keyframes neonFlow {
+            0% { background-position: 0% center; }
+            100% { background-position: 200% center; }
+        }
+        .verified-check {
+            width: 24px;
+            height: 24px;
+            color: var(--verify-color);
+            filter: drop-shadow(0 2px 8px var(--verify-glow));
+            flex-shrink: 0;
+        }
+
+        /* Thanh hướng dẫn vượt link */
+        .guide-bars-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+            margin-top: 6px;
+        }
+        .guide-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 11px;
+            width: 100%;
+            padding: 11px 13px;
+            border-radius: 20px;
+            text-decoration: none;
+            color: var(--text-primary);
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+        }
+        .guide-bar.bar-bypass {
+            border: 1.5px solid rgba(147, 51, 234, 0.38);
+            box-shadow: 0 10px 26px rgba(124, 58, 237, 0.14), var(--glass-shadow);
+        }
+        .guide-bar:active {
+            transform: scale(0.97);
+        }
+        .guide-bar::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -75%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.36), transparent);
+            transform: skewX(-25deg);
+            animation: barShine 3.8s infinite;
+            pointer-events: none;
+        }
+        @keyframes barShine {
+            0% { left: -75%; }
+            40%, 100% { left: 135%; }
+        }
+        .guide-icon-box {
+            width: 42px;
+            height: 42px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: #ffffff;
+        }
+        .guide-icon-box.icon-bypass {
+            background: linear-gradient(135deg, #7c3aed 0%, #a855f7 55%, #ec4899 100%);
+            box-shadow: 0 6px 15px rgba(147, 51, 234, 0.38), inset 0 1px 1.5px rgba(255, 255, 255, 0.45);
+        }
+        .guide-text-col {
+            flex: 1;
+            min-width: 0;
+            text-align: left;
+        }
+        .guide-title {
+            font-size: 13.5px;
+            font-weight: 800;
+            letter-spacing: -0.01em;
+            line-height: 1.3;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .guide-title.title-bypass {
+            background: linear-gradient(90deg, #6d28d9, #a21caf);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        :root[data-theme="dark"] .guide-title.title-bypass {
+            background: linear-gradient(90deg, #c4b5fd, #f472b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .guide-sub {
+            font-size: 11.5px;
+            font-weight: 500;
+            color: var(--text-secondary);
+            margin-top: 2px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .guide-arrow {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .guide-arrow.arrow-bypass {
+            background: rgba(147, 51, 234, 0.14);
+            border: 1px solid rgba(168, 85, 247, 0.4);
+            color: #7c3aed;
+        }
+        :root[data-theme="dark"] .guide-arrow.arrow-bypass {
+            background: rgba(168, 85, 247, 0.2);
+            color: #e879f9;
+        }
+
+        /* Khu vực Danh Mục & Tìm Kiếm */
+        .section-heading {
+            font-size: 14.5px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: var(--text-primary);
+        }
+        .section-divider {
+            width: 72px;
+            height: 3.5px;
+            border-radius: 99px;
+            background: linear-gradient(90deg, #7c3aed, #a855f7, #e879f9);
+            box-shadow: 0 2px 10px rgba(168, 85, 247, 0.45);
+            margin: 6px auto 15px;
+        }
+
+        .cat-text-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            padding-bottom: 8px;
+        }
+        .cat-text-btn {
+            position: relative;
+            padding: 9.5px 14px;
+            border-radius: 15px;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-primary);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+        }
+        .cat-text-btn:active {
+            transform: scale(0.93);
+        }
+        .cat-text-btn.active-cat {
+            transform: translateY(-2px);
+            background: linear-gradient(135deg, rgba(124, 58, 237, 0.20), rgba(168, 85, 247, 0.24), rgba(232, 121, 249, 0.20));
+            border: 1.5px solid rgba(147, 51, 234, 0.78);
+            box-shadow: 0 8px 20px rgba(147, 51, 234, 0.24);
+        }
+        .cat-dot {
+            position: absolute;
+            bottom: -6px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 22px;
+            height: 3.5px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #9333ea, #d946ef);
+            box-shadow: 0 0 10px rgba(168, 85, 247, 0.85);
+        }
+        .cat-count {
+            min-width: 20px;
+            height: 20px;
+            padding: 0 6px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 700;
+            color: #ffffff;
+            background: linear-gradient(135deg, #7c3aed, #a855f7);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 6px rgba(124, 58, 237, 0.35);
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 16px;
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--text-primary);
+            outline: none;
+            margin: 10px 0 16px;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .search-input::placeholder {
+            color: var(--text-secondary);
+        }
+        .search-input:focus {
+            border-color: rgba(147, 51, 234, 0.75);
+            box-shadow: 0 0 0 3.5px rgba(168, 85, 247, 0.22), var(--glass-shadow);
+        }
+
+        /* Danh sách thẻ Script / Mod */
+        .cards-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .banner-box {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: 18px;
+            overflow: hidden;
+            background: #14082b;
+            margin-bottom: 12px;
+            border: 1px solid rgba(192, 132, 252, 0.26);
+        }
+        .banner-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .banner-fallback {
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 28% 28%, #581c87 0%, #241046 56%, #0f0720 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 18px;
+            text-align: center;
+        }
+        .banner-fallback-tag {
+            padding: 3.5px 13px;
+            border-radius: 999px;
+            background: rgba(196, 181, 253, 0.16);
+            border: 1px solid rgba(216, 180, 254, 0.45);
+            color: #e9d5ff;
+            font-size: 11px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .banner-fallback-title {
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 16.5px;
+            letter-spacing: 0.2px;
+            text-transform: uppercase;
+            text-shadow: 0 2px 14px rgba(147, 51, 234, 0.6);
+            line-height: 1.35;
+        }
+
+        .meta-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+        }
+        .pill-working {
+            background: rgba(16, 185, 129, 0.14);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            color: #059669;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 700;
+        }
+        :root[data-theme="dark"] .pill-working {
+            background: rgba(52, 211, 153, 0.14);
+            border: 1px solid rgba(52, 211, 153, 0.32);
+            color: #6ee7b7;
+        }
+        .script-title {
+            font-size: 15.5px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 13px;
+            line-height: 1.4;
+            text-transform: uppercase;
+            letter-spacing: -0.01em;
+            color: var(--text-primary);
+        }
+        .btn-single-wrap {
+            display: block;
+            width: 100%;
+        }
+        .action-btn {
+            width: 100%;
+            padding: 13px 14px;
+            border-radius: 16px;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+            text-align: center;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            cursor: pointer;
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+        }
+        .action-btn:active { transform: scale(0.96); }
+        .btn-dl {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(90deg, #6d28d9 0%, #9333ea 50%, #ec4899 100%);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            box-shadow: 0 8px 22px rgba(124, 58, 237, 0.38), inset 0 1px 2px rgba(255, 255, 255, 0.4);
+        }
+        .btn-dl::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -80%;
+            width: 45%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+            transform: skewX(-25deg);
+            animation: barShine 3.8s infinite;
+            pointer-events: none;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 28px 18px;
+            border-radius: 22px;
+            color: var(--text-secondary);
+            font-size: 13.5px;
+            font-weight: 600;
+        }
+
+        /* Đĩa nhạc nền góc trái dưới */
+        .music-btn {
+            position: fixed;
+            bottom: 16px;
+            left: 16px;
+            z-index: 60;
+            padding: 8px 14px;
+            border-radius: 999px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            color: var(--text-primary);
+            transition: transform 0.18s ease;
+        }
+        .music-btn:active { transform: scale(0.94); }
+        .music-disc {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #7c3aed, #a855f7, #ec4899);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: #ffffff;
+            box-shadow: 0 2px 8px rgba(147, 51, 234, 0.45);
+        }
+
+        /* Toast thông báo */
+        #toast-msg {
+            position: fixed;
+            top: 18px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2147483647;
+            padding: 10px 18px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            text-align: center;
+            white-space: nowrap;
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Lớp nền cực quang tím & tuyết rơi toàn trang -->
+    <div class="aurora-bg">
+        <div class="aurora-blob blob-1"></div>
+        <div class="aurora-blob blob-2"></div>
+        <div class="aurora-blob blob-3"></div>
+    </div>
+    <canvas id="snowCanvas"></canvas>
+    <div id="snow-crystal-layer"></div>
+
+    <!-- Giao diện chính (Hiển thị ngay lập tức, không màn hình chờ) -->
+    <main class="app-wrap">
+
+        <!-- Thanh trên cùng: Đồng hồ Việt Nam & Nút Light/Dark -->
+        <div class="top-bar">
+            <div class="pill-btn liquid-glass">
+                <span class="live-dot"></span>
+                <span id="clock-text">Morning! 00:00:00 ☀️</span>
+            </div>
+
+            <button type="button" class="pill-btn liquid-glass" onclick="toggleTheme()" title="Đổi giao diện Sáng/Tối">
+                <span id="theme-icon">☀️</span>
+                <span id="theme-label">Light</span>
+            </button>
+        </div>
+
+        <!-- Hồ sơ thương hiệu & Logo đầu trang -->
+        <section class="profile-box">
+            <div class="avatar-stage">
+                <div class="fire-aura-outer"></div>
+                <div class="fire-aura-inner"></div>
+                <div class="hood-ring">
+                    <div class="avatar-circle">
+                        <img id="main-avatar"
+                             src="https://i.ibb.co/k2R9N9fH/B7650-CF6-D6-BF-4683-9-CF5-AC4-CC01-C89-DF.png"
+                             loading="eager"
+                             decoding="sync"
+                             alt="Logo">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Huy hiệu phía trên lời chào (tự ẩn nếu chuHuyHieuTrenLogo để trống) -->
+            <div id="verified-pill-wrap" class="verified-pill liquid-glass">
+                <span class="verified-pill-dot"></span>
+                <span id="verified-pill-text"></span>
+            </div>
+
+            <div id="profile-hi" class="hi-text"></div>
+
+            <div class="name-row">
+                <h1 id="profile-name" class="name-title"></h1>
+                <svg class="verified-check" viewBox="0 0 24 24" fill="currentColor" aria-label="Verified">
+                    <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-1.9 14.7L6 12.6l1.5-1.5 2.6 2.6 6.4-6.4 1.5 1.5-7.9 7.9z"/>
+                </svg>
+            </div>
+
+            <!-- Thanh hướng dẫn vượt link -->
+            <div id="guide-bars-wrap" class="guide-bars-stack">
+                <a id="btn-vuot-link"
+                   href="#"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="guide-bar bar-bypass liquid-glass">
+                    <div class="guide-icon-box icon-bypass">
+                        <svg style="width: 20px; height: 20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 9.9-1"></path>
+                        </svg>
+                    </div>
+                    <div class="guide-text-col">
+                        <div id="vuot-link-title" class="guide-title title-bypass"></div>
+                        <div id="vuot-link-sub" class="guide-sub"></div>
+                    </div>
+                    <div class="guide-arrow arrow-bypass">
+                        <svg style="width: 16px; height: 16px;" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Khu vực Danh Mục Script & Ô Tìm Kiếm -->
+        <section style="text-align: center; margin-bottom: 8px;">
+            <div id="section-heading" class="section-heading"></div>
+            <div class="section-divider"></div>
+
+            <div id="category-row" class="cat-text-row"></div>
+
+            <input id="search-input"
+                   type="text"
+                   class="search-input liquid-glass"
+                   placeholder=""
+                   oninput="renderCards()">
+        </section>
+
+        <!-- Danh sách thẻ Script / Mod -->
+        <section id="cards-container" class="cards-stack"></section>
+
+    </main>
+
+    <!-- Nút nhạc nền góc trái dưới -->
+    <div class="music-btn liquid-glass" onclick="toggleMusicManual(event)">
+        <div id="music-disc" class="music-disc">🎵</div>
+        <span id="music-label">Nhạc: Chạm bật</span>
+    </div>
+    <audio id="bg-audio" loop preload="auto" playsinline></audio>
+
+    <!-- Toast thông báo nổi -->
+    <div id="toast-msg" class="liquid-glass">🚀 Đang mở liên kết...</div>
+
+    <script>
+        /* =========================================================================
+           1. LOGO DỰ PHÒNG (TỰ HIỆN NẾU LINK LOGO CHÍNH LỖI HOẶC ĐỂ TRỐNG)
+           ========================================================================= */
+        function buildFallbackLogoSvg(brandText) {
+            const safeBrand = escapeHtml(brandText || "PulseX").slice(0, 12);
+            return "data:image/svg+xml;utf8," + encodeURIComponent(`
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+                <defs>
+                    <radialGradient id="sky" cx="50%" cy="38%" r="62%">
+                        <stop offset="0%" stop-color="#c084fc"/>
+                        <stop offset="35%" stop-color="#9333ea"/>
+                        <stop offset="70%" stop-color="#4c1d95"/>
+                        <stop offset="100%" stop-color="#090616"/>
+                    </radialGradient>
+                    <linearGradient id="neonRing" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#e879f9"/>
+                        <stop offset="50%" stop-color="#a855f7"/>
+                        <stop offset="100%" stop-color="#7c3aed"/>
+                    </linearGradient>
+                </defs>
+                <circle cx="250" cy="250" r="240" fill="url(#sky)" stroke="url(#neonRing)" stroke-width="12"/>
+                <circle cx="250" cy="250" r="230" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+                <text x="250" y="270" text-anchor="middle" fill="#ffffff" stroke="#1e1038" stroke-width="10" paint-order="stroke" font-family="Arial Black, sans-serif" font-size="68" font-weight="900">${safeBrand}</text>
+            </svg>`);
+        }
+
+        function escapeHtml(str) {
+            return String(str == null ? "" : str)
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById("toast-msg");
+            if (!toast) return;
+            toast.textContent = message;
+            toast.style.opacity = "1";
+            clearTimeout(window._toastTimeout);
+            window._toastTimeout = setTimeout(() => {
+                toast.style.opacity = "0";
+            }, 2000);
+        }
+
+        /* =========================================================================
+           2. ĐỌC 100% CẤU HÌNH TỪ window.CAI_DAT_WEB VÀ ĐỔ LÊN GIAO DIỆN
+           ========================================================================= */
+        function applyCustomBranding() {
+            const cfg = window.CAI_DAT_WEB || {};
+            const fallbackLogo = buildFallbackLogoSvg(cfg.tenHienThi || "PulseX");
+            const mainAvatar = document.getElementById("main-avatar");
+
+            // Tiêu đề tab trình duyệt
+            document.title = cfg.tieuDeTabTrinhDuyet || cfg.tenHienThi || "PulseX";
+
+            // Ảnh logo tròn đầu trang (hiện tức thì, tự fallback nếu link rỗng hoặc lỗi)
+            if (mainAvatar) {
+                const logoUrl = (cfg.logoDauTrang || "").trim();
+                mainAvatar.alt = (cfg.tenHienThi || "PulseX") + " Logo";
+                mainAvatar.onerror = function() {
+                    this.onerror = null;
+                    this.src = fallbackLogo;
+                };
+                if (!logoUrl) {
+                    mainAvatar.src = fallbackLogo;
+                } else if (mainAvatar.getAttribute("src") !== logoUrl) {
+                    mainAvatar.src = logoUrl;
+                }
+            }
+
+            // Huy hiệu phía trên lời chào (tự ẩn nếu để "")
+            const badgeWrap = document.getElementById("verified-pill-wrap");
+            const badgeText = document.getElementById("verified-pill-text");
+            const badgeVal = (cfg.chuHuyHieuTrenLogo || "").trim();
+            if (badgeWrap && badgeText) {
+                if (badgeVal) {
+                    badgeText.textContent = badgeVal;
+                    badgeWrap.style.display = "inline-flex";
+                } else {
+                    badgeWrap.style.display = "none";
+                }
+            }
+
+            // Lời chào & Tên thương hiệu
+            const hiEl = document.getElementById("profile-hi");
+            const hiVal = (cfg.dongChao || "").trim();
+            if (hiEl) {
+                hiEl.textContent = hiVal;
+                hiEl.style.display = hiVal ? "block" : "none";
+            }
+
+            const nameEl = document.getElementById("profile-name");
+            if (nameEl) {
+                nameEl.textContent = cfg.tenHienThi || "PulseX";
+            }
+
+            // Thanh hướng dẫn vượt link
+            const guideWrap = document.getElementById("guide-bars-wrap");
+            const btnVuot = document.getElementById("btn-vuot-link");
+            const vuotTitle = document.getElementById("vuot-link-title");
+            const vuotSub = document.getElementById("vuot-link-sub");
+            const guideTitleText = (cfg.textCachVuotLink || "").trim();
+
+            if (guideWrap && btnVuot && vuotTitle && vuotSub) {
+                if (guideTitleText) {
+                    guideWrap.style.display = "flex";
+                    btnVuot.href = (cfg.linkCachVuotLink || "#").trim() || "#";
+                    vuotTitle.textContent = guideTitleText;
+                    vuotSub.textContent = cfg.subTextCachVuotLink || "";
+                    btnVuot.onclick = function() {
+                        handleScriptClick("vuot_link", guideTitleText);
+                    };
+                } else {
+                    guideWrap.style.display = "none";
+                }
+            }
+
+            // Tiêu đề danh mục & ô tìm kiếm
+            const headingEl = document.getElementById("section-heading");
+            if (headingEl) {
+                headingEl.textContent = cfg.tieuDeDanhMuc || "• DANH MỤC SCRIPT •";
+            }
+
+            const searchEl = document.getElementById("search-input");
+            if (searchEl) {
+                searchEl.placeholder = cfg.chuOTimKiem || "🔍 Tìm nhanh script";
+            }
+        }
+
+        /* =========================================================================
+           3. HIỆU ỨNG TUYẾT RƠI TÍM / TRẮNG (CANVAS + BÔNG TUYẾT ❄ ❅ ❆)
+           ========================================================================= */
+        (function initSnowfallEffect() {
+            const crystalLayer = document.getElementById("snow-crystal-layer");
+            if (crystalLayer) {
+                const chars = ["❄", "❅", "❆", "•"];
+                for (let i = 0; i < 28; i++) {
+                    const span = document.createElement("span");
+                    span.className = "snow-crystal";
+                    span.textContent = chars[i % chars.length];
+                    span.style.left = (Math.random() * 100) + "vw";
+                    span.style.fontSize = (10 + Math.random() * 12) + "px";
+                    span.style.opacity = (0.38 + Math.random() * 0.5).toFixed(2);
+                    span.style.setProperty("--sway", ((Math.random() > 0.5 ? 1 : -1) * (15 + Math.random() * 25)) + "px");
+                    span.style.animationDuration = (6 + Math.random() * 7) + "s";
+                    span.style.animationDelay = (-Math.random() * 12) + "s";
+                    crystalLayer.appendChild(span);
+                }
+            }
+
+            const canvas = document.getElementById("snowCanvas");
+            if (!canvas) return;
+            const ctx = canvas.getContext("2d");
+            const flakes = [];
+
+            function resize() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+            window.addEventListener("resize", resize);
+            resize();
+
+            for (let i = 0; i < 45; i++) {
+                flakes.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    r: Math.random() * 2.2 + 0.8,
+                    vx: (Math.random() - 0.5) * 0.6,
+                    vy: Math.random() * 1.1 + 0.5,
+                    alpha: Math.random() * 0.5 + 0.22
+                });
+            }
+
+            function drawSnow() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+                const rgb = isDark ? "233, 213, 255" : "168, 85, 247";
+
+                for (let i = 0; i < flakes.length; i++) {
+                    const f = flakes[i];
+                    ctx.beginPath();
+                    ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(${rgb}, ${f.alpha})`;
+                    ctx.fill();
+
+                    f.x += f.vx;
+                    f.y += f.vy;
+                    if (f.y > canvas.height + 5) {
+                        f.y = -5;
+                        f.x = Math.random() * canvas.width;
+                    }
+                    if (f.x > canvas.width + 5) f.x = -5;
+                    if (f.x < -5) f.x = canvas.width + 5;
+                }
+                requestAnimationFrame(drawSnow);
+            }
+            drawSnow();
+        })();
+
+        /* =========================================================================
+           4. RENDER DANH MỤC & DANH SÁCH THẺ SCRIPT / MOD
+           ========================================================================= */
+        const ALL_CAT = "__ALL__";
+        let activeCategory = ALL_CAT;
+
+        function buildFallbackBannerHtml(brandTag, catName, title) {
+            const safeBrand = escapeHtml(brandTag || "PULSEX");
+            const safeCat = escapeHtml(catName || "SCRIPT VIP");
+            const safeTitle = escapeHtml(title || "");
+            return `
+                <div class="banner-fallback">
+                    <div class="banner-fallback-tag">${safeBrand} • ${safeCat}</div>
+                    <div class="banner-fallback-title">${safeTitle}</div>
+                </div>
+            `;
+        }
+
+        function renderCategories() {
+            const row = document.getElementById("category-row");
+            if (!row) return;
+            row.innerHTML = "";
+
+            const cfg = window.CAI_DAT_WEB || {};
+            const cats = cfg.categories || {};
+            const keys = Object.keys(cats);
+            const allLabel = cfg.chuNutTatCa || "Tất Cả";
+
+            let totalCount = 0;
+            keys.forEach(k => { totalCount += ((cats[k] && cats[k].items) || []).length; });
+
+            [ALL_CAT, ...keys].forEach(key => {
+                const isAll = (key === ALL_CAT);
+                const catObj = isAll ? {} : cats[key];
+                const count = isAll ? totalCount : ((catObj.items || []).length);
+                const isActive = (activeCategory === key);
+                const labelText = isAll ? allLabel : key;
+
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "cat-text-btn liquid-glass" + (isActive ? " active-cat" : "");
+                btn.onclick = () => {
+                    activeCategory = key;
+                    renderCategories();
+                    renderCards();
+                };
+                btn.innerHTML = `
+                    <span>${escapeHtml(labelText)}</span>
+                    <span class="cat-count">${count}</span>
+                    ${isActive ? '<span class="cat-dot"></span>' : ''}
+                `;
+                row.appendChild(btn);
+            });
+        }
+
+        function renderCards() {
+            const container = document.getElementById("cards-container");
+            if (!container) return;
+            container.innerHTML = "";
+
+            const cfg = window.CAI_DAT_WEB || {};
+            const cats = cfg.categories || {};
+            const dateLabel = cfg.chuNgayUp || "Ngày up:";
+            const workingLabel = (cfg.chuTrangThaiWorking || "").trim();
+            const dlLabel = cfg.chuNutLinkTai || "Link Tải";
+            const defaultBannerTag = cfg.chuNhanBannerMacDinh || "PULSEX";
+
+            const rawKeyword = (document.getElementById("search-input")?.value || "").trim();
+            const keyword = rawKeyword.toLowerCase();
+            let list = [];
+
+            if (activeCategory === ALL_CAT) {
+                Object.keys(cats).forEach(catName => {
+                    const isNoBannerCat = Boolean(cats[catName] && cats[catName].noBanner);
+                    (cats[catName].items || []).forEach(it => {
+                        list.push({ ...it, _catName: catName, _noBanner: isNoBannerCat || Boolean(it.noBanner) });
+                    });
+                });
+            } else if (cats[activeCategory]) {
+                const isNoBannerCat = Boolean(cats[activeCategory].noBanner);
+                list = (cats[activeCategory].items || []).map(it => ({
+                    ...it,
+                    _catName: activeCategory,
+                    _noBanner: isNoBannerCat || Boolean(it.noBanner)
+                }));
+            }
+
+            if (keyword) {
+                list = list.filter(it =>
+                    (it.title || "").toLowerCase().includes(keyword) ||
+                    (it._catName || "").toLowerCase().includes(keyword)
+                );
+            }
+
+            if (list.length === 0) {
+                container.innerHTML = `<div class="empty-state liquid-glass">Không tìm thấy script phù hợp với từ khoá "${escapeHtml(rawKeyword)}".</div>`;
+                return;
+            }
+
+            list.forEach((item, idx) => {
+                const itemId = item.id || ("item_" + idx);
+                const dlUrl = (item.linkTai || item.downloadLink || "#").trim() || "#";
+                const safeTitle = escapeHtml(item.title || "");
+                const safeDate = escapeHtml(item.date || "");
+                const safeDlLabel = escapeHtml(dlLabel);
+                const workingHtml = workingLabel
+                    ? `<span class="pill-working">${escapeHtml(workingLabel)}</span>`
+                    : "";
+
+                const card = document.createElement("div");
+
+                if (item._noBanner) {
+                    card.className = "liquid-card no-banner-card";
+                    card.innerHTML = `
+                        <div class="meta-row">
+                            <span>📅 ${escapeHtml(dateLabel)} <strong>${safeDate}</strong></span>
+                            ${workingHtml}
+                        </div>
+                        <div class="script-title">${safeTitle}</div>
+                        <div class="btn-single-wrap">
+                            <a href="${escapeHtml(dlUrl)}" target="_blank" rel="noopener noreferrer"
+                               class="action-btn btn-dl">
+                                <span>${safeDlLabel}</span>
+                                <span>📥</span>
+                            </a>
+                        </div>
+                    `;
+                } else {
+                    const bannerUrl = (item.banner || "").trim();
+                    const fallbackHtml = buildFallbackBannerHtml(defaultBannerTag, item._catName, item.title);
+
+                    card.className = "liquid-card";
+                    card.innerHTML = `
+                        <div class="banner-box">
+                            ${bannerUrl ? `<img src="${escapeHtml(bannerUrl)}" alt="${safeTitle}">` : fallbackHtml}
+                        </div>
+                        <div class="meta-row">
+                            <span>📅 ${escapeHtml(dateLabel)} <strong>${safeDate}</strong></span>
+                            ${workingHtml}
+                        </div>
+                        <div class="script-title">${safeTitle}</div>
+                        <div class="btn-single-wrap">
+                            <a href="${escapeHtml(dlUrl)}" target="_blank" rel="noopener noreferrer"
+                               class="action-btn btn-dl">
+                                <span>${safeDlLabel}</span>
+                                <span>📥</span>
+                            </a>
+                        </div>
+                    `;
+
+                    // Nếu ảnh banner bị lỗi link, tự động thay bằng bìa tím mặc định đẹp mắt
+                    if (bannerUrl) {
+                        const imgEl = card.querySelector(".banner-box img");
+                        if (imgEl) {
+                            imgEl.onerror = function() {
+                                const box = this.parentElement;
+                                if (box) box.innerHTML = fallbackHtml;
+                            };
+                        }
+                    }
+                }
+
+                const linkEl = card.querySelector(".btn-dl");
+                if (linkEl) {
+                    linkEl.addEventListener("click", () => handleScriptClick(itemId, dlLabel));
+                }
+
+                container.appendChild(card);
+            });
+        }
+
+        function handleScriptClick(itemId, label) {
+            showToast("🚀 Đang mở " + label + "...");
+        }
+
+        /* =========================================================================
+           5. ĐỒNG HỒ GIỜ VIỆT NAM, SÁNG/TỐI & NHẠC NỀN TỰ PHÁT KHI CHẠM
+           ========================================================================= */
+        function updateClock() {
+            try {
+                const now = new Date();
+                const vn = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Ho_Chi_Minh" }));
+                const h = vn.getHours();
+                const m = String(vn.getMinutes()).padStart(2, "0");
+                const s = String(vn.getSeconds()).padStart(2, "0");
+                const hh = String(h).padStart(2, "0");
+
+                let label = "Night!";
+                let icon = "🌙";
+                if (h >= 5 && h < 11) { label = "Morning!"; icon = "☀️"; }
+                else if (h >= 11 && h < 14) { label = "Noon!"; icon = "🌤️"; }
+                else if (h >= 14 && h < 18) { label = "Afternoon!"; icon = "⛅"; }
+
+                const el = document.getElementById("clock-text");
+                if (el) el.textContent = `${label} ${hh}:${m}:${s} ${icon}`;
+            } catch (err) {
+                // Giữ an toàn nếu thiết bị không hỗ trợ timeZone
+            }
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+
+        function toggleTheme() {
+            const root = document.documentElement;
+            const isDark = root.getAttribute("data-theme") === "dark";
+            root.setAttribute("data-theme", isDark ? "light" : "dark");
+            document.getElementById("theme-icon").textContent = isDark ? "☀️" : "🌙";
+            document.getElementById("theme-label").textContent = isDark ? "Light" : "Dark";
+        }
+
+        const audioEl = document.getElementById("bg-audio");
+        if (audioEl && window.CAI_DAT_WEB && window.CAI_DAT_WEB.linkNhacNen) {
+            audioEl.src = window.CAI_DAT_WEB.linkNhacNen.trim();
+        }
+        let musicStarted = false;
+
+        function unlockAudio() {
+            if (musicStarted || !audioEl || !audioEl.src) return;
+            audioEl.volume = 1.0;
+            audioEl.play().then(() => {
+                musicStarted = true;
+                document.getElementById("music-disc").style.animation = "spin360 3s linear infinite";
+                document.getElementById("music-label").textContent = "Nhạc: Đang phát";
+            }).catch(() => {});
+        }
+        ["touchstart", "touchend", "click"].forEach(evt => {
+            document.addEventListener(evt, unlockAudio, { passive: true });
+        });
+
+        function toggleMusicManual(e) {
+            if (e) e.stopPropagation();
+            if (!audioEl || !audioEl.src) return;
+            if (audioEl.paused) {
+                audioEl.play().then(() => {
+                    musicStarted = true;
+                    document.getElementById("music-disc").style.animation = "spin360 3s linear infinite";
+                    document.getElementById("music-label").textContent = "Nhạc: Đang phát";
+                }).catch(() => {});
+            } else {
+                audioEl.pause();
+                document.getElementById("music-disc").style.animation = "none";
+                document.getElementById("music-label").textContent = "Nhạc: Đã tắt";
+            }
+        }
+
+        // Khởi chạy ngay lập tức
+        applyCustomBranding();
+        renderCategories();
+        renderCards();
+    </script>
+</body>
+</html>
